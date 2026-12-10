@@ -12,7 +12,7 @@ A 676/2023. (XII. 19.) Korm. rendelet (az EU energiahatékonysági irányelv át
 ## 1. Most beadható
 | Pályázat | Kiíró | Támogatás | Önrész | Határidő | Feltétel a házra | Forrás |
 |---|---|---|---|---|---|---|
-| Kamatmentes felújítási támogatás + vissza nem térítendő kamattámogatás | XIII. ker. Önkormányzat / Közszolgáltató | kamatmentes kölcsön **160 000 Ft/lakás** (36–50 lakásos kategória) → **44 lakásra kb. 7,04 M Ft** (max. 15 M Ft), 5 év, utófinanszírozás; vagy banki hitel kamatának 50%-a 5 évig. Pl. tető, homlokzat, gépészet, garázskapu, lépcsőház, akadálymentesítés | 20% | ⚠️ **2026-12-31** (egy forrás szerint folyamatos – a Közszolgáltatónál ellenőrizendő) | jogosult ✔ | https://www.budapest13.hu/palyazatok/kamatmentes-felujitasi-tamogatas-es-vissza-nem-teritendo-kamattamogatas-tarsashazaknak-lakasszovetkezeteknek-2026/ · https://www.budapest13.hu/wp-content/uploads/2026/02/Kamatmentes-felujitasi-tamogatas-2026.pdf |
+| Kamatmentes felújítási támogatás + vissza nem térítendő kamattámogatás | XIII. ker. Önkormányzat / Közszolgáltató | kamatmentes kölcsön **160 000 Ft/lakás** (36–50 lakásos kategória) → **44 lakásra kb. 7,04 M Ft** (max. 15 M Ft), 5 év, utófinanszírozás; vagy banki hitel kamatának 50%-a 5 évig. Pl. tető, homlokzat, gépészet, garázskapu, kerékpártároló, lépcsőház, akadálymentesítés | 20% | ⚠️ **2026-12-31** (egy forrás szerint folyamatos – a Közszolgáltatónál ellenőrizendő) | jogosult ✔ | https://www.budapest13.hu/palyazatok/kamatmentes-felujitasi-tamogatas-es-vissza-nem-teritendo-kamattamogatas-tarsashazaknak-lakasszovetkezeteknek-2026/ · https://www.budapest13.hu/wp-content/uploads/2026/02/Kamatmentes-felujitasi-tamogatas-2026.pdf |
 | EKR – energiaszolgáltatói támogatás | kötelezett energiaszolgáltatók | a megtakarítás arányában, akár önerő nélkül | változó | folyamatos, szolgáltatónként változik (2026 tavaszán részben leállt) | szigetelés, nyílászáró, hőszivattyú igen; **gázkazán cseréje nem** | https://biztosdontes.hu/cikkek/ekr-energiahatekonysegi-rendszer · https://telex.hu/gazdasag/2026/03/04/szigeteles-ingyenes-padlas-homlokzat-ekr-tamogatas-mvm-hem |
 
 ## 2. Hamarosan nyílik / évente visszatér
@@ -45,6 +45,7 @@ A 676/2023. (XII. 19.) Korm. rendelet (az EU energiahatékonysági irányelv át
 | Okos villamosenergia-fogyasztásmérők (RRF-GS-6.7.1-26) | Energiaügyi Minisztérium | 100%, 26,6 Mrd Ft | áramszolgáltatóknak szólt (2026-07-02 – 07-15), a lakók ingyen kapják a cserét | https://www.palyazat.gov.hu/kozlemenyek/megjelent-az-okos-villamosenergia-fogyasztasmerok-beszerzesenek-es-telepitesenek-tamogatasa-cimu-rrf-gs-6-7-1-26-kodszamu-felhivas |
 | Wekerle Plusz Családi Ház Program | Kormány / MFB | 30–50% vissza nem térítendő (max. 7,5 M Ft) + kedvezményes hitel, 2027 februártól | családi házaknak; a társasházi ág a Wekerle Társasházi Program (fent) | https://wekerle.kormany.hu/ · https://tudastar.money.hu/hir/20261021/120-ezer-otthon-felujitasat-segitheti-az-uj-energetikai-program/ |
 | Energiakorszerűsítési célú otthonfelújítási program (KEHOP Plusz, Széchenyi Terv Plusz) | MFB / Energiaügyi Minisztérium | 2,5–6 M Ft kölcsön + vissza nem térítendő rész | 2007 előtt épült családi házaknak; 2026 áprilisban felfüggesztették (elfogyott a keret) | https://www.beol.hu/helyi-kozelet/2026/04/otthonfelujitasi-program-tamogatasi-kerelmek-beadasa-bekes · https://palyazatmenedzser.hu/energiakorszerusitesi-celu-otthonfelujitasi-program/ |
+| Lakossági azbesztmentesítés 2026 | NEÜ | vissza nem térítendő, összesen 925 M Ft keret; az elszállítás véghatárideje 2027-09-30 | a 2006-os házban azbeszttartalmú építőanyag nem várható (Magyarországon 2005 óta tiltott) | https://szentlorinc.hu/images/hirek/2026/0324/Palyazati_felhivas.pdf |
 | Vidéki Otthonfelújítási Program | Kormány | kamattámogatott hitel + támogatás | vidéki településeknek, magánszemélyeknek; lezárult 2026-06-30 | https://www.money.hu/videki-otthonfelujitasi-program |
 | Vállalati e-autó program | Energiaügyi Minisztérium | járműbeszerzés | cégeknek, járműre (nem töltőre) | https://adozona.hu/altalanos/Vallalati_eauto_program_tobb_mint_otezer_ny_FI776O |
 | Erzsébetváros (VII.) társasház-felújítási pályázat 2026 | VII. ker. | fele kamatmentes kölcsön, fele vissza nem térítendő | csak VII. kerületi házaknak | https://erzsebetvaros.hu/page/2026-evi-tarsashaz-felujitasi-palyazati-kiiras |
@@ -94,6 +95,14 @@ Utoljára frissítve: 2026-12-10
 **Fix források:** GitHub gépéről 11/16, az otthoni gépről 15/16 elérhető (csak az MFB nem, tanúsítványhiba). Új pályázatos link egyik forráson sem jelent meg.
 
 **Letöltött és feldolgozott linkek (Actions):** wekerle.kormany.hu (megerősíti: tégla 5 M Ft/lakás, 2027 március), 1359/2026. Korm. határozat, money.hu (Wekerle Plusz), beol.hu (KEHOP felfüggesztés), OTP-hír, Vízművek távleolvasás. Nem tölthető le a GitHubról: kisalfold.hu (404), Pályázatmenedzser (403 – az otthoni gép letöltötte).
+**Ütemezett próbafutás – 2026-12-10 13:42 (6 keresés):**
+- Magyar Közlöny társasház támogatás december 2026 – nincs új (a 1359/2026. Korm. határozat a legfrissebb)
+- XIII. ker. udvarzöldítés, „Tiszta utca, rendes ház” 2027 – 2027-es kiírás még nincs
+- hőszivattyú társasház 2026–2027, gázkazán kiváltás – csak a Wekerle Plusz (2027 március), gázkazán nem
+- homlokzatfelújítás Budapest 2026–2027 – csak kerületi (a XIII. kamatmentes fedi)
+- MBH, Gránit társasházi hitel 2026 – társasházi pályázat nincs
+- azbesztmentesítés, kerékpártároló, esővízgyűjtő 2026 – **új:** NEÜ azbesztmentesítés (nem jogosult); a XIII. kamatmentes a kerékpártárolót is támogatja
+Letöltve (Actions): az azbesztmentesítési felhívás (925 M Ft, 2027-09-30) és a XIII. kamatmentes kiírás.
 </details>
 
 ### Forrásfigyelés (automatikus)
@@ -117,4 +126,4 @@ A feldolgozáskor ezeket nem sikerült letölteni; ha fut az otthoni gép, napon
 _Generated by [Claude Code](https://claude.ai/code)_
 
 ---
-Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-10 13:03. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
+Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-10 13:44. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
