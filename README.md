@@ -110,7 +110,7 @@ Letöltve (Actions): az azbesztmentesítési felhívás (925 M Ft, 2027-09-30) �
 
 ### Forrásfigyelés (automatikus)
 - GitHub: legutóbb 2026-12-10 22:18, 11/16 forrás elérhető
-- otthoni gép: legutóbb 2026-12-10 22:28, 15/16 forrás elérhető
+- otthoni gép: legutóbb 2026-12-11 06:17, 15/16 forrás elérhető
 
 **Nem sikerült lekérni (1):** ezeket az oldalakat kézzel érdemes megnézni.
 
@@ -124,4 +124,4 @@ A feldolgozáskor ezeket nem sikerült letölteni; ha fut az otthoni gép, napon
 - https://www.kisalfold.hu/orszag-vilag/2026/11/wekerle-plusz-akar-5-millio-forintot-kaphatnak-a-tarsashazak — HTTP 403 (tiltja a gépet) (első hiba: 2026-12-10)
 
 ---
-Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-10 22:34. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
+Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-11 06:17. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
