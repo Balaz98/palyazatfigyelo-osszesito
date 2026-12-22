@@ -100,7 +100,7 @@ Utoljára frissítve: 2026-12-21
 
 ### Forrásfigyelés (automatikus)
 - GitHub: legutóbb 2026-12-14 21:40, 11/16 forrás elérhető
-- otthoni gép: legutóbb 2026-12-21 06:17, 15/16 forrás elérhető
+- otthoni gép: legutóbb 2026-12-22 06:17, 15/16 forrás elérhető
 
 **Nem sikerült lekérni (1):** ezeket az oldalakat kézzel érdemes megnézni.
 
@@ -113,9 +113,8 @@ A feldolgozáskor ezeket nem sikerült letölteni; ha fut az otthoni gép, napon
 
 - https://www.kisalfold.hu/orszag-vilag/2026/11/wekerle-plusz-akar-5-millio-forintot-kaphatnak-a-tarsashazak — HTTP 403 (tiltja a gépet) (első hiba: 2026-12-10)
 - https://www.tht.hu/hirek/felmillio-forint-vissza-nem-teritendo-tamogatast-kaphatnak-a-xiii-keruleti-tarsashazak-biztonsagtechnikai-fejlesztesekre — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-14)
-- https://palyazatmenedzser.hu/wekerle-tarsashazi-es-panel-program/ — időtúllépés (első hiba: 2026-12-21)
 - https://www.tht.hu/hirek/december-23-ig-velemenyezhetok-a-wekerle-plusz-hirdetesi-szabalyai-a-kormanyzati-dokumentumtar-szerint — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-21)
 - https://www.tht.hu/hirek/tarsashazi-kamerak-es-digitalis-ugyintezes-ket-fontos-adatvedelmi-allasfoglalas-szuletett — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-21)
 
 ---
-Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-21 08:37. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
+Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-22 06:17. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
