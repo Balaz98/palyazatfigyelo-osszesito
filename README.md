@@ -100,7 +100,7 @@ Utoljára frissítve: 2026-12-21
 
 ### Forrásfigyelés (automatikus)
 - GitHub: legutóbb 2026-12-14 21:40, 11/16 forrás elérhető
-- otthoni gép: legutóbb 2026-12-25 06:17, 15/16 forrás elérhető
+- otthoni gép: legutóbb 2026-12-26 06:17, 15/16 forrás elérhető
 
 **Nem sikerült lekérni (1):** ezeket az oldalakat kézzel érdemes megnézni.
 
@@ -117,4 +117,4 @@ A feldolgozáskor ezeket nem sikerült letölteni; ha fut az otthoni gép, napon
 - https://www.tht.hu/hirek/tarsashazi-kamerak-es-digitalis-ugyintezes-ket-fontos-adatvedelmi-allasfoglalas-szuletett — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-21)
 
 ---
-Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-25 06:17. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
+Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-26 06:17. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
