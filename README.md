@@ -115,6 +115,7 @@ A feldolgozáskor ezeket nem sikerült letölteni; ha fut az otthoni gép, napon
 - https://www.tht.hu/hirek/felmillio-forint-vissza-nem-teritendo-tamogatast-kaphatnak-a-xiii-keruleti-tarsashazak-biztonsagtechnikai-fejlesztesekre — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-14)
 - https://www.tht.hu/hirek/december-23-ig-velemenyezhetok-a-wekerle-plusz-hirdetesi-szabalyai-a-kormanyzati-dokumentumtar-szerint — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-21)
 - https://www.tht.hu/hirek/tarsashazi-kamerak-es-digitalis-ugyintezes-ket-fontos-adatvedelmi-allasfoglalas-szuletett — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-21)
+- https://www.tht.hu/hirek/hatalyba-lepett-a-wekerle-plusz-energetikai-felujitasi-programhoz-kapcsolodo-kedvezmenyes-kozjegyzoi-dijszabas — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-28)
 
 ---
-Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-28 06:17. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
+Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-28 08:36. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
