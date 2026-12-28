@@ -19,7 +19,7 @@ A 676/2023. (XII. 19.) Korm. rendelet (az EU energiahatékonysági irányelv át
 ## 2. Hamarosan nyílik / évente visszatér
 | Pályázat | Kiíró | Támogatás | Önrész | Várható nyitás | Feltétel a házra | Forrás |
 |---|---|---|---|---|---|---|
-| **Wekerle Társasházi Program (Wekerle Plusz)** | Kormány / MFB | kamatmentes hitel max. **5 M Ft/lakás** (tégla; 44 lakásra elvben 220 M Ft), 15–20 év; 30% (D–G) vagy 50% (H–I besorolás) vissza nem térítendő, a hiteltartozásból levonva | 200 ezer Ft/lakás (44 lakásra 8,8 M Ft) | **2027 március** (wekerle.kormany.hu); a felhívás kidolgozási határideje 2026-12-15 (lejárt, de 2026-12-18-án még nem volt nyilvános; a hirdetési szabályok 12-23-ig véleményezhetők; tervezet: a társasházi kölcsön közjegyzői díja a normál díj 15%-a), igénylési rendszer 2027-02-28-ig; igénylés az MFB Pont Plusz bankfiókokban | legalább 30% energiamegtakarítás (tanúsítvány előtte-utána); **A–C besorolású épület nem vehet részt** – a 2006-os ház besorolása dönt; elszámolható: szigetelés, nyílászáró, fűtés/melegvíz-korszerűsítés (hőszivattyú), gázkazán nem | https://wekerle.kormany.hu/ · https://njt.jog.gov.hu/jogszabaly/2026-1359-30-22 · https://grantis.hu/wekerle-program-tarsashazaknak-igy-keszitsetek-fel-a-hazat-a-palyazatra/ · https://tudastar.money.hu/hir/20261216/kedvezmenyes-kozjegyzoi-dij-johet-a-wekerle-plusz-felujitasi-hitelekre/ · https://www.tht.hu/hirek/december-23-ig-velemenyezhetok-a-wekerle-plusz-hirdetesi-szabalyai-a-kormanyzati-dokumentumtar-szerint/3475 |
+| **Wekerle Társasházi Program (Wekerle Plusz)** | Kormány / MFB | lakásonként együtt legfeljebb **5 M Ft** kamatmentes kölcsön és vissza nem térítendő támogatás (tégla; távfűtéses épületnél 4 M Ft), 15–20 év; 30% (D–G) vagy 50% (H–I besorolás) vissza nem térítendő; összkeret több mint 273 Mrd Ft, kb. 2100 ház / 60 000 lakás | az elszámolható költség 5%-a, de max. 200 000 Ft/lakás (44 lakásra max. 8,8 M Ft) | **2027 március**; a részletes feltételek tervezete 2026-12-22-én megjelent, **2027-01-06-ig véleményezhető**; igénylési rendszer 2027-02-28-ig; igénylés az MFB Pont Plusz bankfiókokban; a kedvezményes közjegyzői díj (a normál 15%-a) a THT szerint 12-23-tól hatályos | legalább 30% primerenergia-megtakarítás (tanúsítvány előtte-utána); **A–C besorolás nem kap vissza nem térítendőt** – a 2006-os ház besorolása dönt; elszámolható: szigetelés, nyílászáró, hőszivattyú, hőszivattyús klíma, melegvíz, lift-energetika, költségosztó, termosztatikus szelep; **gázkazán nem** | https://www.portfolio.hu/ingatlan/20261222/felujitasi-program-megerkeztek-a-tarsashazi-es-panel-wekerle-plusz-reszletei-885183 · https://infostart.hu/belfold/2026/12/22/jo-hir-a-panelben-tarsashazban-eloknek-60-ezer-lakasra-273-milliard-forint-jut-energetikai-felujitasra · https://hvg.hu/gazdasag/20261222_wekerle-plusz-energetikai-felujitas-tarsashaz-panel-palyazat · https://wekerle.kormany.hu/ · https://njt.jog.gov.hu/jogszabaly/2026-1359-30-22 · https://biztosdontes.hu/cikkek/wekerle-plusz-hitel-kedvezmenyes-kozjegyzoi-dijszabas |
 | XIII. ker. udvarzöldítés | XIII. ker. | vissza nem térítendő 0,3–1 M Ft (közös projekt 3 M Ft); díszfa max. 300 000 Ft | – | 2027 január–március (2026: 01-30 → 03-31) | ha van belső udvar, zöldíthető homlokzat vagy mélygarázs fölötti felület | https://www.budapest13.hu/palyazatok/palyazati-felhivas-2026-evi-udvarzolditesi-palyazat/ |
 | XIII. ker. „Tiszta utca, rendes ház” | XIII. Kerületi Közszolgáltató | díjazás a ház környezetének rendben tartásáért (havi helyszíni szemle alapján); összeg a kiírásban | – | 2027 február (2026: beadás 03-12-ig, együttműködés 04-01 – 12-31) | XIII. kerületi társasház ✔ | https://kozszolgaltato.bp13.hu/wp-content/uploads/2026/02/2_sz_melleklet_tur2026_paly_felhivas.pdf |
 | OTP Bank Társasházi Pályázat | OTP Bank | vissza nem térítendő, 2026-ban 50 M Ft keret; 40+ lakásos kategóriában nyertesenként **3 M Ft** (pl. lépcsőlift, közös terek, tető) | – | 2027 tavasz – a bank 2026-12-04-i közlése szerint 2027-ben is kiírja (2026: beadás 05-31-ig) | OTP-s társasházi számla kell (nyitható) | https://otpbusiness.hu/tarsashazipalyazat/pdf/Palyazati_kiiras_2026.pdf · https://www.otpbank.hu/portal/hu/hirek/igy-segithet-az-otp-tarsashazi-palyazat |
@@ -47,6 +47,7 @@ A 676/2023. (XII. 19.) Korm. rendelet (az EU energiahatékonysági irányelv át
 | Wekerle Plusz Családi Ház Program | Kormány / MFB | 30–50% vissza nem térítendő (max. 7,5 M Ft) + kedvezményes hitel, 2027 februártól | családi házaknak; a társasházi ág a Wekerle Társasházi Program (fent) | https://wekerle.kormany.hu/ · https://tudastar.money.hu/hir/20261021/120-ezer-otthon-felujitasat-segitheti-az-uj-energetikai-program/ |
 | Energiakorszerűsítési célú otthonfelújítási program (KEHOP Plusz, Széchenyi Terv Plusz) | MFB / Energiaügyi Minisztérium | 2,5–6 M Ft kölcsön + vissza nem térítendő rész | 2007 előtt épült családi házaknak; 2026 áprilisban felfüggesztették (elfogyott a keret) | https://www.beol.hu/helyi-kozelet/2026/04/otthonfelujitasi-program-tamogatasi-kerelmek-beadasa-bekes · https://palyazatmenedzser.hu/energiakorszerusitesi-celu-otthonfelujitasi-program/ |
 | Lakossági azbesztmentesítés 2026 | NEÜ | vissza nem térítendő, összesen 925 M Ft keret; az elszállítás véghatárideje 2027-09-30 | a 2006-os házban azbeszttartalmú építőanyag nem várható (Magyarországon 2005 óta tiltott) | https://szentlorinc.hu/images/hirek/2026/0324/Palyazati_felhivas.pdf |
+| Budapesti lakótelepi zöldfelület-gondozási pályázat (határidő meghosszabbítva) | Fővárosi Önkormányzat | max. 500 000 Ft/lakóközösség | lakótelepi lakóközösségeknek szól; a Tatai u. 20. nem lakótelepi ház | https://www.tht.hu/hirek/meghosszabbitottak-a-budapesti-lakotelepi-zoldfelulet-gondozasi-palyazat-hataridejet-akar-500-ezer-forintot-is-kaphatnak-a-lakokozossegek |
 | Otthoni Energiatároló Program | Energiaügyi Minisztérium | 100 Mrd Ft keret, max. 2,5 M Ft vissza nem térítendő/igénylő (napelemhez akkumulátor) | a 6 lakásnál nagyobb társasház ki van zárva (a ház 44 lakásos) | https://telex.hu/g7/elet/2026/01/09/haztartasi-napelemes-akkutamogatasi-program-reszletek |
 | Társasházi kamerarendszer-pályázat | Ferencváros (IX. ker.) önkormányzata | 8 M Ft keret | csak IX. kerületi házaknak szól; a XIII. kerületben 2026-ra külön kamerás kiírás nincs | https://www.tht.hu/hirek/nyolcmillio-forintbol-telepitene-tarsashazi-kamerarendszereket-ferencvaros-onkormanyzata/3400 |
 | Vidéki Otthonfelújítási Program | Kormány | kamattámogatott hitel + támogatás | vidéki településeknek, magánszemélyeknek; lezárult 2026-06-30 | https://www.money.hu/videki-otthonfelujitasi-program |
@@ -69,33 +70,33 @@ A 676/2023. (XII. 19.) Korm. rendelet (az EU energiahatékonysági irányelv át
 **Automatikusan nem olvasható források:** az otthoni gépről 15/16 forrás elérhető; csak az MFB nem (tanúsítványhiba), ezt a heti keresés fedi le.
 
 ## 5. Teendők
-- **⚠️ December 31-ig (10 nap):** ha van tervezett felújítás, a XIII. kerületi kamatmentes támogatás beadása (a Közszolgáltató oldala szerint 2026-12-31 23:59 a határidő).
+- **⚠️ December 31-ig (3 nap):** ha van tervezett felújítás, a XIII. kerületi kamatmentes támogatás beadása (2026-12-31 23:59). Ha lecsúszik: a 2027-es kiírás várhatóan januárban jelenik meg.
 - **Biztonságtechnika (új XIII. kerületi támogatás):** ha szóba jön a garázskapu-beléptető, kamera vagy videó-kaputelefon, ajánlatot kérni, és **a munka előtt** beadni; a határidőt és a beadás módját a Közszolgáltatónál kérdezni. Max. 500 000 Ft, 50% önrész.
 - **Kamera előtt adatvédelem:** a társasházi kamerázáshoz adatkezelési szabályzat kell (közgyűlési döntés, tájékoztató tábla, tárolási idő); a NAIH szerint a lakók hozzájárulása nem lehet a jogalap. https://www.naih.hu/files/Adatved_allasfoglalas_tarsashazi-kamerazas.pdf · https://www.tht.hu/hirek/tarsashazi-kamerak-es-digitalis-ugyintezes-ket-fontos-adatvedelmi-allasfoglalas-szuletett/3474
 - **Távleolvasás (2027-01-01):** ajánlat a mérők cseréjére / rádiós modulra, vagy költséghatékonysági vizsgálat; megkérdezni a Közszolgáltatót, elszámolható-e a kamatmentes támogatásban.
+- **Wekerle véleményezés (2027-01-06-ig):** a tervezethez a közös képviselő vagy bárki észrevételt tehet (pl. a gázkazános házak hőszivattyús átállásáról). Ingyenes budapesti felkészítő segítségről a THT írt, ellenőrizendő.
 - **Wekerle előkészítés:** energetikai tanúsítvány (a jogosultság ezen múlik), közgyűlési döntés-előkészítés, kivitelezői ajánlat. Ötlet: a lépcsőházi gázkazánok kiváltása hőszivattyúval + napelem (gázkazán-csere nem támogatott) – a felhívás megjelenésekor ellenőrizni.
 - **Kiderítendő:** van-e belső udvar / zöldíthető felület, van-e a ház előtt gondozható zöldsáv.
 
-Utoljára frissítve: 2026-12-21
+Utoljára frissítve: 2026-12-28
 
-<details><summary><b>Napló – 2026-12-21, heti futás</b> (keresések és átnézett források)</summary>
+<details><summary><b>Napló – 2026-12-28, heti futás</b> (keresések és átnézett források)</summary>
 
-**Webes keresések (11):**
-- Wekerle Társasházi Program felhívás megjelent december 2026 véleményezés – 12-18-án még nem nyilvános; indulás 2027 március
-- XIII. kerület biztonságtechnikai támogatás pályázati kiírás határidő – hivatalos kiírás nem kereshető; a kamatmentes 2026-12-31 23:59-ig
-- Wekerle közjegyzői munkadíj kedvezmény társasház – **új:** tervezet, a normál díj 15%-a
-- társasházi kamera adatvédelmi állásfoglalás NAIH 2026 – a 2020-as NAIH-állásfoglalás a mérvadó; a THT 12-18-i cikke friss állásfoglalásról ír
-- kötelező anyagfelmérés 1000 m² nagyfelújítás azbeszt 2027 – nem igazolható, a ház 2006-os
-- társasház pályázat 2027 január indul – nincs januári kiírás
-- Budapest Főváros társasház támogatás 2027 költségvetés – nincs 2027-es fővárosi társasházi program
-- hőszivattyú napelem társasház pályázat 2027 Széchenyi Terv Plusz – a 2027-es program a Wekerle Plusz
-- OTP Társasházi Pályázat 2027 – még nincs kiírás (várhatóan tavasszal)
-- távleolvasás 2027-01-01 hőmennyiségmérő halasztás – halasztás nincs
-- elektromos autó töltő társasház mélygarázs támogatás 2027 – nincs társasházi töltő-támogatás
+**Webes keresések (10):**
+- Wekerle Plusz társasházi és panelprogram részletes feltételei, január 6 véleményezés – **új:** a tervezet 12-22-én megjelent (Portfolio, Infostart, HVG)
+- Wekerle Plusz társasházi tervezet: gázkazán, hőszivattyú, elszámolható költségek, besorolás – gázkazán nem; hőszivattyú, klíma, lift-energetika igen
+- hvg Wekerle Plusz energetikai felújítás társasház panel december 2026 – 273 Mrd Ft, 2100 ház, 60 000 lakás
+- ingyenes szakértői segítség budapesti társasházak Wekerle Plusz – nem megerősíthető (csak a THT-cím)
+- Wekerle Plusz kedvezményes közjegyzői díjszabás hatályba lépett – a lakáshitelre 12-04-től; a felújítási programra a THT szerint 12-23-tól
+- budapesti lakótelepi zöldfelület-gondozási pályázat meghosszabbítás 500 ezer Ft – lakótelepi, a ház nem az (nem jogosult)
+- XIII. kerület kamatmentes 2027 kiírás január – még nincs 2027-es kiírás
+- társasházi pályázat 2027 új kiírás Budapest kerület – a kerületi kiírások a 2027-es költségvetés után jönnek
+- EKR társasház 2027 január új szabályok – nincs új
+- távleolvasható költségmegosztó 2027-01-01 gázkazán – halasztás nincs; a TKM csak távhős
 
-**Forrásfigyelés (otthoni gép, 12-15 – 12-21):** 20 új link, mind THT-hír vagy XIII. kerületi lakáspályázat-eredmény. Érdemi: Wekerle közjegyzői díj, Wekerle Plusz véleményezés, társasházi kamerák adatvédelme, mélygarázsok új tűzvédelmi irányelvei (tervezésre vonatkozik, a meglévő házra nem). Pályázat nem volt köztük. A GitHub ütemezett futása kimaradt, mert a Pi naponta átnézte a forrásokat.
+**Forrásfigyelés (otthoni gép, 12-22 – 12-28):** kb. 25 új link (THT-hírek, XIII. ker. Társasházi kisokos). Érdemi: a Wekerle Plusz tervezet és véleményezés, a közjegyzői díj, az ingyenes felkészítő segítség, a budapesti lakótelepi zöldfelület-pályázat meghosszabbítása (lakótelepi, nem jogosult). Új, a házra szóló pályázat nem volt. A Pi 12-22-én letöltötte a korábban nem elérhető palyazatmenedzser.hu oldalt.
 
-**Actions-feldolgozás (heti komment):** kozszolgaltato.bp13.hu kamatmentes 2026 (15 M Ft/pályázat, 20% önrész), money.hu közjegyzői díj (30 M Ft hitelnél 21 000 Ft), naih.hu állásfoglalás (elérhető). Nem tölthető le a GitHubról: palyazatmenedzser.hu (időtúllépés), a két THT-cikk (a link a kommentben csonkult, 404); teljes címük a törzsben.
+**Actions-feldolgozás (heti komment):** portfolio.hu (5 M / 4 M Ft, önerő 5%, max. 200 000 Ft/lakás), infostart.hu, hvg.hu, biztosdontes.hu, kozszolgaltato.bp13.hu – mind elérhető. Nem tölthető le a GitHubról: a THT-cikk a közjegyzői díjról (a link a kommentben csonkult, 404).
 </details>
 
 ### Forrásfigyelés (automatikus)
@@ -118,4 +119,4 @@ A feldolgozáskor ezeket nem sikerült letölteni; ha fut az otthoni gép, napon
 - https://www.tht.hu/hirek/hatalyba-lepett-a-wekerle-plusz-energetikai-felujitasi-programhoz-kapcsolodo-kedvezmenyes-kozjegyzoi-dijszabas — HTTP 404 (nincs ilyen oldal) (első hiba: 2026-12-28)
 
 ---
-Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-28 08:36. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
+Automatikusan frissül a pályázatfigyelő összesítőjéből. Utolsó frissítés: 2026-12-28 08:37. Az adatok tájékoztató jellegűek; beadás előtt mindig az eredeti kiírást ellenőrizd.
